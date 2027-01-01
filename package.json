@@ -11,8 +11,8 @@
   "devDependencies": {
     "tailwindcss": "3.4.19",
     "daisyui": "4.12.24",
-    "prettier": "3.10.1",
-    "typescript": "7.0.2",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
     "axe-core": "4.14.1"
   },
   "dependencies": {
